@@ -1,0 +1,1 @@
+# -Ex-No-09---Design-and-Simulation-of-a-3-bit-Linear-Feedback-Shift-Register-LFSR-
